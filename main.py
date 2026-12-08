@@ -359,7 +359,11 @@ def clear_history(state: State) -> Page:
         Button("Home", index)
     ])
 
-
+set_site_information(
+    "Grace Nguyen",
+    "Dataset analyzer for water-related datasets",
+    "Dataset analyzer"
+)
 # ==========================================
 # START SERVER
 # ==========================================
